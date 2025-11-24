@@ -1,0 +1,104 @@
+.asignacion-wrapper {
+    background: #ffffff;
+    width: 80%;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    border-left: 6px solid #1cb5a3; 
+    font-family: Arial, sans-serif;
+}
+
+.asignacion-wrapper h1,
+.asignacion-wrapper h2 {
+    text-align: center;
+    color: #0d776d;
+    margin-bottom: 20px;
+}
+
+.asignacion-wrapper ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+.asignacion-wrapper li {
+    background: #f3fdfc; 
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+    color: #444;
+    border: 1px solid #c9f2ed;
+}
+
+.asignacion-wrapper li a {
+    color: #1cb5a3;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.asignacion-wrapper li a:hover {
+    color: #139385;
+    text-decoration: underline;
+}
+
+.asignacion-wrapper form {
+    margin-top: 20px;
+}
+
+.asignacion-wrapper label {
+    font-weight: bold;
+    color: #0d776d;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.asignacion-wrapper select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #1cb5a3;
+    border-radius: 8px;
+    background: #f3fdfc;
+    color: #333;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.asignacion-wrapper select:focus {
+    border-color: #0d776d;
+    outline: none;
+    box-shadow: 0 0 6px rgba(28,181,163,0.4);
+}
+
+.asignacion-wrapper button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: #1cb5a3;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 15px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.asignacion-wrapper button:hover {
+    background: #139385;
+}
+
+.asignacion-wrapper p {
+    text-align: center;
+    color: #444;
+    font-size: 15px;
+    margin-top: 15px;
+}

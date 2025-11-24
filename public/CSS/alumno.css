@@ -1,0 +1,100 @@
+/* ================================
+   ESTILOS MI PERFIL - ALUMNO
+   ================================ */
+
+body {
+    background-color: #b6e2c8; /* verde pastel */
+    font-family: 'Poppins', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Contenedor principal */
+.perfil-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 35px 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Título */
+h2 {
+    text-align: center;
+    color: #1b4332;
+    margin-bottom: 25px;
+}
+
+/* Campos de formulario */
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    color: #1b4332;
+    margin-bottom: 6px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #9ed2a6;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #40916c;
+    box-shadow: 0 0 6px rgba(64, 145, 108, 0.4);
+    outline: none;
+}
+
+/* Botones */
+.btn {
+    display: block;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #52b788;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #40916c;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 12px;
+    display: inline-block;
+}
+
+.btn-secondary:hover {
+    background-color: #565e64;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .perfil-container {
+        padding: 25px;
+        max-width: 90%;
+    }
+}

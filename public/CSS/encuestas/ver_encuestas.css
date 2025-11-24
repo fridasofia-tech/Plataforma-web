@@ -1,0 +1,71 @@
+/* WRAPPER GENERAL */
+.encuestas-alumno-wrapper {
+    background: #ffffff;
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    border-left: 6px solid #1cb5a3; /* Verde aqua */
+    font-family: Arial, sans-serif;
+}
+
+/* TITULOS */
+.encuestas-alumno-wrapper h2 {
+    text-align: center;
+    color: #0d776d;
+    margin-bottom: 10px;
+}
+
+.encuestas-alumno-wrapper p {
+    text-align: center;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+/* TABLA */
+.encuestas-alumno-wrapper table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.encuestas-alumno-wrapper th, 
+.encuestas-alumno-wrapper td {
+    padding: 12px 15px;
+    border: 1px solid #c9f2ed;
+    text-align: left;
+}
+
+.encuestas-alumno-wrapper th {
+    background: #1cb5a3;
+    color: white;
+    font-weight: bold;
+}
+
+.encuestas-alumno-wrapper tr:nth-child(even) {
+    background: #f3fdfc; /* Verde aqua muy suave */
+}
+
+/* ENLACE DE ACCIÓN */
+.encuestas-alumno-wrapper a {
+    text-decoration: none;
+    color: #1cb5a3;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.encuestas-alumno-wrapper a:hover {
+    color: #139385;
+    text-decoration: underline;
+}
+
+/* MENSAJE SIN ENCUESTAS */
+.encuestas-alumno-wrapper .no-encuestas {
+    text-align: center;
+    color: #444;
+    font-size: 16px;
+    margin-top: 20px;
+}

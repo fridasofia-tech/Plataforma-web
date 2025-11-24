@@ -1,0 +1,120 @@
+/* ===== ESTILOS GENERALES ===== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5faf9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+h2 {
+    text-align: center;
+    color: #2d8075;
+    margin-bottom: 25px;
+}
+
+
+/* ===== BOTÓN NUEVO AVISO ===== */
+
+a[href*="action=crear"] {
+    display: inline-block;
+    background: #4ab8a5;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 20px;
+    transition: 0.2s;
+}
+
+a[href*="action=crear"]:hover {
+    background: #3d9e8e;
+}
+
+
+/* ===== TABLA ===== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+}
+
+th {
+    background: #40a394;   /* Verde aqua suave */
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #cdebe7;
+}
+
+tr:nth-child(even) {
+    background: #f2faf8;
+}
+
+tr:hover {
+    background: #e4f5f3;
+}
+
+
+/* ===== LINKS DE ACCIONES ===== */
+
+td a {
+    text-decoration: none;
+    color: #017171;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+td a:hover {
+    color: #1a5c53;
+}
+
+
+/* ===== BOTÓN REGRESAR AL DASHBOARD ===== */
+
+.btn-regresar-dashboard {
+    display: inline-block;
+    background: #7fb8b0;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-regresar-dashboard:hover {
+    background: #6aa39b;
+}
+
+.alert {
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+

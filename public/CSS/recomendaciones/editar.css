@@ -1,0 +1,90 @@
+/* ======= ESTILO GENERAL ======= */
+body {
+    font-family: Arial, sans-serif;
+    background: #eefaf7; /* aqua muy suave */
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #2a7f70;
+    margin-bottom: 20px;
+}
+
+/* ======= FORMULARIO ======= */
+form {
+    background: white;
+    width: 70%;
+    max-width: 600px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #285e55;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #a7d3cc;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #f7fffd;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+/* Campo deshabilitado */
+input[disabled] {
+    background: #e3f5f2;
+    color: #5b7975;
+}
+
+/* ======= BOTONES ======= */
+button {
+    margin-top: 20px;
+    background: #2a7f70;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #1e5e54;
+}
+
+/* Botón cancelar */
+.btn-cancelar {
+    display: inline-block;
+    margin-left: 10px;
+    margin-top: 20px;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 8px;
+    background: #c7ede7;
+    color: #2a7f70;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn-cancelar:hover {
+    background: #a7d3cc;
+}

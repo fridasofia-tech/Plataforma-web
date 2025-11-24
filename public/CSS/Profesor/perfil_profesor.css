@@ -1,0 +1,102 @@
+/* Fondo general */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #B2F7E6, #4EBA9D);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* TARJETA DEL PERFIL */
+.perfil-container {
+    width: 420px;
+    background: white;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 18px rgba(0,0,0,0.25);
+}
+
+/* Título */
+.perfil-container h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Label */
+label {
+    font-weight: bold;
+    color: #444;
+    margin-top: 10px;
+    display: block;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    outline: none;
+    font-size: 14px;
+    box-sizing: border-box;
+    background-color: #fff;
+}
+
+/* Botón principal */
+.btn-primary {
+    background-color: #1DC4BB;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+    display: block;
+    margin-top: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background-color: #17A39C;
+}
+
+/* Botón eliminar */
+.btn-danger {
+    background-color: #E74C3C;
+    color: white;
+    padding: 12px;
+    display: block;
+    text-align: center;
+    border-radius: 8px;
+    margin-top: 10px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.btn-danger:hover {
+    background-color: #C0392B;
+}
+
+/* Botón regresar */
+.btn-secondary {
+    background-color: #6C757D;
+    color: white;
+    padding: 12px;
+    display: block;
+    text-align: center;
+    border-radius: 8px;
+    margin-top: 10px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.btn-secondary:hover {
+    background-color: #5A6268;
+}

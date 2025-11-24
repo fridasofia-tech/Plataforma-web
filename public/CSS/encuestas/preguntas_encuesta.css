@@ -1,0 +1,108 @@
+.preguntas-wrapper {
+    background: #ffffff;
+    width: 80%;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    border-left: 6px solid #1cb5a3; /* Verde aqua */
+    font-family: Arial, sans-serif;
+}
+
+.preguntas-wrapper h2,
+.preguntas-wrapper h3 {
+    text-align: center;
+    color: #0d776d;
+    margin-bottom: 20px;
+}
+
+.preguntas-wrapper form {
+    margin-bottom: 25px;
+}
+
+#preguntas-container input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 2px solid #1cb5a3;
+    border-radius: 8px;
+    background: #f3fdfc;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+#preguntas-container input[type="text"]:focus {
+    border-color: #0d776d;
+    outline: none;
+    box-shadow: 0 0 6px rgba(28,181,163,0.4);
+}
+
+.preguntas-wrapper button {
+    padding: 10px 18px;
+    margin-right: 10px;
+    background: #1cb5a3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.preguntas-wrapper button:hover {
+    background: #139385;
+    transform: translateY(-2px);
+}
+
+.preguntas-wrapper ul {
+    list-style: none;
+    padding: 0;
+}
+
+.preguntas-wrapper li {
+    background: #f3fdfc;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #c9f2ed;
+    font-size: 15px;
+    color: #444;
+}
+
+.preguntas-wrapper li a {
+    color: #1cb5a3;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.preguntas-wrapper li a:hover {
+    color: #139385;
+    text-decoration: underline;
+}
+.boton-volver {
+background-color: #4a90e2;
+color: #fff;
+padding: 10px 20px;
+border: none;
+border-radius: 8px;
+font-size: 16px;
+font-weight: 600;
+cursor: pointer;
+transition: background-color 0.3s, transform 0.2s;
+}
+
+.boton-volver:hover {
+background-color: #357ab7;
+transform: scale(1.05);
+}
+
+.boton-volver:active {
+background-color: #2a5d8f;
+}

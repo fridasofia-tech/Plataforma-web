@@ -1,0 +1,73 @@
+/* ======== ESTILO GENERAL ======== */
+body {
+    font-family: Arial, sans-serif;
+    background: #eefaf7; /* aqua MUY suave */
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    color: #2a7f70;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* ======== TARJETAS DE RECOMENDACIONES ======== */
+.list-group-item {
+    background: white;
+    border-radius: 10px;
+    padding: 18px 20px;
+    border: 1px solid #c9e9e3;
+    transition: 0.3s ease;
+}
+
+.list-group-item:hover {
+    background: #f3fffd;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* Texto principal */
+.list-group-item p {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #316b62;
+}
+
+/* Información secundaria */
+small {
+    color: #517d77;
+    display: block;
+}
+
+/* ======== ALERTA SIN RECOMENDACIONES ======== */
+.alert {
+    background: #dff7f2;
+    border-left: 6px solid #2a7f70;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #285e55;
+}
+
+/* ======== BOTÓN DASHBOARD ======== */
+.btn-dashboard {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 18px;
+    background: #2a7f70;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.btn-dashboard:hover {
+    background: #1e5e54;
+}

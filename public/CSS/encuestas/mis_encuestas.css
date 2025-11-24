@@ -1,0 +1,84 @@
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-top: 20px;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+li {
+    background: #ffffff;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 14px rgba(0,0,0,0.15);
+}
+
+li span {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+li small {
+    color: #666;
+    font-size: 14px;
+}
+
+li a {
+    align-self: flex-start;
+    margin-top: 5px;
+    background: #007bff;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background .2s ease;
+}
+
+li a:hover {
+    background: #0056c4;
+}
+
+p {
+    text-align: center;
+    font-size: 18px;
+    color: #777;
+    font-family: 'Poppins', sans-serif;
+}
+.btn-regresar {
+    display: inline-block;
+    margin: 20px 0;
+    padding: 8px 14px;
+    border: 2px solid #444;
+    border-radius: 8px;
+    color: #444;
+    background: transparent;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    transition: .2s;
+}
+
+.btn-regresar:hover {
+    background: #444;
+    color: #fff;
+}
+

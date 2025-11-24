@@ -1,0 +1,168 @@
+/* ======= Estilos generales ======= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 40px;
+    overflow-y: auto;
+}
+
+/* ======= Contenedor principal ======= */
+.perfil-container {
+    background: #ffffff;
+    width: 420px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 30px 35px;
+    text-align: left;
+}
+
+/* ======= Header dentro del contenedor ======= */
+.perfil-header {
+    background-color: #d8f3ef; /* verde pastel */
+    padding: 15px 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.perfil-header h2 {
+    color: #2d8075;
+    font-size: 1.6rem;
+    margin: 0;
+}
+
+/* ======= Mensaje ======= */
+.mensaje-alerta {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.alert-success{
+    background: #c8f7c5;
+    padding: 12px;
+    border-left: 5px solid #42b72a;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.alert-error{
+    background: #ffcccc;
+    padding: 12px;
+    border-left: 5px solid #cc0000;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+/* ======= Formulario ======= */
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    color: #555;
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px 5px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    background-color: #f9fafb;
+    font-size: 0.95rem;
+    color: #333;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #94d3ac;
+    background-color: #fff;
+    outline: none;
+}
+
+/* ======= Botones ======= */
+.btn {
+    display: inline-block;
+    text-align: center;
+    border: none;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    padding: 10px 1px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.btn-primary {
+    background-color: #4ab8a5; /* verde aqua */
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #3d9e8e;
+}
+
+.btn-secondary {
+    background-color: #7fb8b0; 
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-secondary:hover {
+    background-color: #6aa39b;
+}
+
+.btn-danger {
+    background-color: #d9534f;
+    color: #fff;        
+}
+
+.btn-danger:hover {
+    background-color: #c9302c;
+}
+
+/* ======= Contenedor de acciones ======= */
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* ======= Responsividad ======= */
+@media (max-width: 480px) {
+    .perfil-container {
+        width: 90%;
+        padding: 25px;
+    }
+}
+
+/* Mensaje de alerta dentro del contenedor */
+.mensaje-alerta {
+    text-align: center;
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.alert-success {
+    background-color: #c8f7c5;
+    color: #2d7a28;
+    border-left: 5px solid #42b72a;
+}
+
+.alert-error {
+    background-color: #ffcccc;
+    color: #a70000;
+    border-left: 5px solid #cc0000;
+}

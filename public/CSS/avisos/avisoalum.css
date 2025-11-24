@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3fdfc; /* verde aqua MUY suave */
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #0d776d; /* verde aqua oscuro */
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.aviso {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 700px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    border-left: 6px solid #1cb5a3; /* Verde aqua moderado */
+}
+
+.aviso h4 {
+    margin: 0;
+    font-size: 22px;
+    color: #0d776d;
+}
+
+.aviso p {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #444;
+}
+
+.aviso small {
+    color: #666;
+    font-size: 14px;
+}
+
+hr {
+    width: 80%;
+    max-width: 730px;
+    border: 0;
+    border-bottom: 1px solid #c9f2ed;
+    margin: 10px auto 25px;
+}
+
+.btn-regresar {
+    display: block;
+    width: fit-content;
+    background: #1cb5a3;
+    padding: 10px 18px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 25px auto;
+    font-size: 16px;
+    transition: 0.3s;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.btn-regresar:hover {
+    background: #139385;
+}

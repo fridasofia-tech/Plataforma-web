@@ -1,0 +1,123 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5faf9; 
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+h2 {
+    text-align: center;
+    color: #2d8075; 
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+}
+
+th {
+    background: #40a394;  
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #cdebe7;
+}
+
+tr:nth-child(even) {
+    background: #f2faf8;
+}
+
+tr:hover {
+    background: #e4f5f3;
+}
+
+button {
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    transition: 0.2s;
+}
+
+.btn-editar {
+    background: #4ab8a5; 
+}
+.btn-editar:hover {
+    background: #3d9e8e;
+}
+
+.btn-eliminar {
+    background: #e57373; 
+}
+.btn-eliminar:hover {
+    background: #d36363;
+}
+
+.btn-registrar {
+    display: inline-block;
+    background: #4ab8a5;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 20px;
+    transition: 0.2s;
+}
+.btn-registrar:hover {
+    background: #3d9e8e;
+}
+
+.volver {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.btn-volver {
+    background: #7fb8b0;
+    padding: 10px 18px;
+    font-size: 16px;
+}
+.btn-volver:hover {
+    background: #6aa39b;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead tr {
+        display: none;
+    }
+
+    td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        width: 45%;
+        font-weight: bold;
+        color: #2d8075;
+    }
+}

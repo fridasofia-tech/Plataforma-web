@@ -1,0 +1,75 @@
+/* ======= FONDO GENERAL ======= */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #e8f5f4; /* Verde aqua pastel */
+    margin: 0;
+    padding: 0;
+}
+
+/* ======= CONTENEDOR PRINCIPAL ======= */
+.contenedor-form {
+    max-width: 700px;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+/* ======= TÍTULO ======= */
+h2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    color: #2d8075; /* Verde oscuro suave */
+    margin-bottom: 25px;
+}
+
+/* ======= TABLA ======= */
+.tabla-usuario {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 12px;
+}
+
+.tabla-usuario th {
+    background: #dff7f3;
+    color: #2c3e50;
+    padding: 14px;
+    text-align: left;
+    width: 35%;
+    border-radius: 12px 0 0 12px;
+    font-weight: 600;
+}
+
+.tabla-usuario td {
+    background: #ecfdfd;
+    padding: 14px;
+    color: #2c3e50;
+    border-radius: 0 12px 12px 0;
+}
+
+/* ======= BOTÓN ======= */
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.25s ease;
+    width: auto;
+}
+
+.btn-centro {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.btn-secondary {
+    background-color: #79c9bb;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #62b4a6;
+}
